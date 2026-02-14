@@ -1,0 +1,17 @@
+{% extends "layouts/base.html" %}
+
+{% block content %}
+    
+<div>
+
+<h2>Dokumen</h2>
+<a href="{{ url_for( 'download_cv' ) }}">Download CV (PDF)</a>
+<br>
+<a href="{{ url_for( 'download_cv_docx' ) }}">Download CV (DOCX)</a>
+
+</body>
+</html>
+    
+</div>
+{% endblock %}
+
